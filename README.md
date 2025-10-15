@@ -1,8 +1,8 @@
-# Hi there 👋 I'm Kishor More
+create readme md fiel and add these "# Hi there 👋 I'm Kishor More
 
 - 🎓 **Student**
 - 💻 **Java Enthusiast**
 
-<!--
-Feel free to connect or explore my repositories!
--->
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=KishorMore-2005&show_icons=true&theme=radical" alt="Stats" />
+</p>"
