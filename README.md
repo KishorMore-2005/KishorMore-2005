@@ -1,4 +1,4 @@
-"# Hi there 👋 I'm Kishor More
+Hi there 👋 I'm Kishor More
 
 - 🎓 **Student**
 - 💻 **Java Enthusiast**
