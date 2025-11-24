@@ -1,4 +1,4 @@
-create readme md fiel and add these "# Hi there 👋 I'm Kishor More
+"# Hi there 👋 I'm Kishor More
 
 - 🎓 **Student**
 - 💻 **Java Enthusiast**
